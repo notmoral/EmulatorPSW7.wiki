@@ -21,7 +21,7 @@ set PATH=C:\Qt\6.10.2\msvc2022_64\bin;%PATH%
 build\EmulatorPSW7.exe
 ```
 
-##🐧 Запуск в Docker (Headless)
+## 🐧 Запуск в Docker (Headless)
 Эмулятор поддерживает работу без графического интерфейса на Linux-серверах.
 
 Сборка:

@@ -12,6 +12,7 @@
 cd C:\путь\к\EmulatorPSW7
 cmake -S . -B build -DCMAKE_PREFIX_PATH="C:\Qt\6.10.2\msvc2022_64" -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release
 cmake --build build
+```
 
 Запуск:
 
